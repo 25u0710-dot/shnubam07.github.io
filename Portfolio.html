@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Personal Website</title>
+  <meta name="description" content="Personal portfolio website hosted on GitHub Pages" />
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: #ffffff;
+      line-height: 1.6;
+    }
+
+    header {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 900px;
+      width: 100%;
+    }
+
+    h1 {
+      font-size: 3rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      font-size: 1.5rem;
+      font-weight: 400;
+      color: #cfd9df;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 1rem;
+      color: #e6e6e6;
+      margin-bottom: 30px;
+    }
+
+    .buttons a {
+      display: inline-block;
+      margin: 10px;
+      padding: 12px 28px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 600;
+      color: #ffffff;
+      border: 2px solid #ffffff;
+      transition: all 0.3s ease;
+    }
+
+    .buttons a:hover {
+      background: #ffffff;
+      color: #203a43;
+    }
+
+    section {
+      padding: 80px 20px;
+      background: #ffffff;
+      color: #333333;
+    }
+
+    section:nth-child(even) {
+      background: #f5f7fa;
+    }
+
+    section h3 {
+      text-align: center;
+      font-size: 2rem;
+      margin-bottom: 40px;
+      color: #203a43;
+    }
+
+    .about, .projects, .contact {
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .project-card {
+      background: #ffffff;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .project-card:hover {
+      transform: translateY(-8px);
+    }
+
+    .project-card h4 {
+      margin-bottom: 10px;
+      color: #203a43;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 20px;
+      background: #203a43;
+      color: #ffffff;
+    }
+
+    footer a {
+      color: #ffffff;
+      text-decoration: none;
+      margin: 0 10px;
+      font-weight: 500;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 2.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <header>
+    <div class="container">
+      <h1>Hello, I'm Shubham Mane</h1>
+      <h2>Student | EEE | GIT Belgaum</h2>
+      <p>
+        Welcome to my personal website. I am a student currently pursuing my studies in Electrical and Electronics Engineering at GIT Belgaum.
+      </p>
+      <div class="buttons">
+        <a href="#about">About Me</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- About Section -->
+  <section id="about">
+    <div class="about">
+      <h3>About Me</h3>
+      <p>
+        <strong>Name:</strong> Shubham Mane<br>
+        <strong>Class:</strong> G<br>
+        <strong>Branch:</strong> Electrical & Electronics Engineering (EEE)<br>
+        <strong>College:</strong> GIT Belgaum
+      </p>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <div class="projects">
+      <h3>My Projects</h3>
+      <div class="projects-grid">
+        <div class="project-card">
+          <h4>Project One</h4>
+          <p>A brief description of your project goes here.</p>
+        </div>
+        <div class="project-card">
+          <h4>Project Two</h4>
+          <p>A brief description of your project goes here.</p>
+        </div>
+        <div class="project-card">
+          <h4>Project Three</h4>
+          <p>A brief description of your project goes here.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <div class="contact">
+      <h3>Contact</h3>
+      <p style="text-align:center;">
+        You can reach me via email or social media.
+      </p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Shubham Mane. All Rights Reserved.</p>
+    <p>
+      <a href="https://github.com/yourusername" target="_blank">GitHub</a> |
+      <a href="https://linkedin.com/in/yourusername" target="_blank">LinkedIn</a> |
+      <a href="mailto:youremail@example.com">Email</a>
+    </p>
+  </footer>
+
+</body>
+</html>
